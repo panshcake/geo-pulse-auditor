@@ -17,7 +17,7 @@
 
 ## How to Install in Chrome (Developer Mode)
 
-1. Click the green **`<> Code`** button at the top of this page and select **Download ZIP**.
+1. Go to https://panshcake.github.io/geo-pulse-website/ and **Download ZIP**.
 2. Extract (unzip) the downloaded folder on your computer.
 3. Open Chrome and go to `chrome://extensions`.
 4. Toggle **Developer mode** ON in the top-right corner.
